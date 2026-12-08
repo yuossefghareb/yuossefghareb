@@ -1,51 +1,22 @@
+# Youssef Ghareb
 
+**Software Engineer · Flutter & ASP.NET Core**  
+Cairo, Egypt · ITI Full Stack .NET graduate · ECPC 2024 finalist
 
-<h1 align="center">Hi, I'm Youssef 👋</h1>
-<h3 align="center">Flutter & .NET Developer | Cairo, Egypt 🇪🇬</h3>
+I build cross-platform mobile apps with Flutter and REST APIs with ASP.NET Core. I’ve worked with freelance clients since 2023 and am open to Flutter and .NET roles, remote or on-site.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ITI-Scholarship%20Graduate-red?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ECPC%202024-Finalist-gold?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Open%20to-Work-brightgreen?style=for-the-badge" />
-</p>
+## Selected work
 
-<p align="center">
-  <a href="mailto:yuossefghareb27@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+| Project | Product | My contribution |
+| --- | --- | --- |
+| [Nawabegh](https://play.google.com/store/apps/details?id=com.wnapp.id1736463096855) | Arabic learning app | Built the Flutter mobile app independently. |
+| [Jawla](https://play.google.com/store/apps/details?id=com.ebaa.myfc) | Live sports results app | Co-developed the Flutter mobile app. |
+| [EDUCA](https://github.com/yuossefghareb/EDUCA_app) | Learning platform for students and teachers | Contributed to the Flutter app as part of a team. |
+| [Bookly](https://github.com/yuossefghareb/bookly-app) | Book discovery app | Flutter code sample with Google Books API integration, Cubit state management, and repository-based data access. |
 
-## 🚀 About me
-I build mobile apps with Flutter and REST APIs with ASP.NET Core. Graduate of ITI's Full Stack .NET scholarship (Ministry of Communications and IT), freelancing since 2023.
+## Tools I use
 
-## 🛠️ Tech stack
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,cs,dotnet,firebase,git,github,postman,docker" />
-</p>
+- **Mobile:** Flutter, Dart, BLoC/Cubit, Dio, Firebase
+- **Backend:** C#, ASP.NET Core Web API, EF Core, SQL Server, SignalR
 
-BLoC · Dio · get_it · EF Core · SQL Server · SignalR · Clean Architecture
-
-## 📱 Apps I've worked on
-| App | What | My part |
-|---|---|---|
-| [Nawabegh](https://play.google.com/store/apps/details?id=com.wnapp.id1736463096855) | Flutter learning app (Google Play) | Built the mobile app solo |
-| [Jawla](https://play.google.com/store/apps/details?id=com.ebaa.myfc) | Flutter app (Google Play) | Mobile app, with a colleague |
-| Cleno Driver | Driver app for a laundry logistics platform (client, private) | Mobile app, with a colleague |
-| [EDUCA](https://github.com/yuossefghareb/EDUCA_app) | Students and teachers platform | Team project |
-
-## 📫 Let's work together
-Open to Flutter and .NET roles, remote or on-site.
-
-
-<!--
-**yuossefghareb/yuossefghareb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Email me](mailto:yuossefghareb27@gmail.com)
